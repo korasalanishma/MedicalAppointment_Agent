@@ -1,0 +1,51 @@
+patient_id,full_name,date_of_birth,phone,email,insurance_company,member_id,is_returning_patient,last_visit_date
+1,Michael Martin,06-12-2003,(970) 393-6427,michael.martin@email.com,BlueCross BlueShield,548022077,TRUE,01/14/2025
+2,Amanda Rivera,                    03/16/1981,(590) 442-9726,amanda.rivera@email.com,Cigna,358035904,TRUE,08-01-2025
+3,Brenda White,08-03-1958,(929) 376-9479,brenda.white@email.com,BlueCross BlueShield,911610627,TRUE,12-10-2023
+4,Steven Nguyen,06/25/2005,(493) 962-5590,steven.nguyen@email.com,Kaiser Permanente,946836208,TRUE,11/13/2024
+5,Edward Nguyen,10-07-2000,(851) 345-8598,edward.nguyen@email.com,Cigna,731636536,FALSE,
+6,Sharon Smith,05-01-1998,(774) 640-9976,sharon.smith@email.com,BlueCross BlueShield,288265639,TRUE,09/22/2023
+7,Helen Lopez,07-12-1993,(302) 430-8602,helen.lopez@email.com,UnitedHealth,576559471,TRUE,06-06-2024
+8,Lisa Hall,06/19/1995,(904) 293-8385,lisa.hall@email.com,UnitedHealth,509136035,FALSE,
+9,Laura Harris,03-05-2001,(464) 591-4646,laura.harris@email.com,Cigna,123576162,TRUE,07-10-2024
+10,Joseph Carter,09/17/1955,(406) 442-3815,joseph.carter@email.com,BlueCross BlueShield,446740060,TRUE,02-01-2024
+11,Steven Martinez,05/27/1967,(710) 715-8576,steven.martinez@email.com,Kaiser Permanente,721081936,FALSE,
+12,Lisa Carter,05/22/1989,(730) 508-7752,lisa.carter@email.com,Cigna,944825041,FALSE,
+13,Sarah Martinez,06-08-1944,(337) 964-5644,sarah.martinez@email.com,UnitedHealth,974029770,TRUE,07/18/2024
+14,Joseph Baker,03/25/1993,(201) 996-8787,joseph.baker@email.com,Cigna,740328744,TRUE,10/19/2024
+15,Mark Young,03/27/1956,(618) 391-5655,mark.young@email.com,UnitedHealth,967339512,TRUE,09-11-2024
+16,Jane Hall,07/21/1949,(338) 527-9901,jane.hall@email.com,Kaiser Permanente,463343778,FALSE,
+17,Ashley Lee,11/27/1946,(381) 922-3604,ashley.lee@email.com,Aetna,649795624,FALSE,
+18,Matthew Moore,10/28/1999,(389) 761-8323,matthew.moore@email.com,Aetna,584581278,TRUE,09-06-2023
+19,Paul Thomas,02-02-1997,(538) 904-2885,paul.thomas@email.com,BlueCross BlueShield,690216974,FALSE,
+20,Paul Scott,03/18/1988,(242) 750-7038,paul.scott@email.com,Cigna,289891923,FALSE,
+21,Sarah Green,08-10-1990,(516) 751-6270,sarah.green@email.com,Kaiser Permanente,106638219,FALSE,
+22,Charles Nelson,02-04-1975,(696) 599-6657,charles.nelson@email.com,Kaiser Permanente,288960295,FALSE,
+23,Sarah Brown,08-09-1982,(547) 595-2107,sarah.brown@email.com,UnitedHealth,567092873,FALSE,
+24,Joshua Robinson,04/22/1956,(430) 245-5583,joshua.robinson@email.com,Humana,388116215,FALSE,
+25,David Clark,12-04-1956,(499) 792-8444,david.clark@email.com,UnitedHealth,305719968,FALSE,
+26,Donna Adams,04/25/1991,(483) 620-2027,donna.adams@email.com,Humana,390598607,FALSE,
+27,Kathleen Carter,09-09-1995,(293) 478-1820,kathleen.carter@email.com,Kaiser Permanente,181532019,TRUE,01/26/2024
+28,Thomas Mitchell,01-07-1947,(436) 498-4818,thomas.mitchell@email.com,Aetna,198604304,FALSE,
+29,Thomas Jones,01-07-1960,(935) 878-3949,thomas.jones@email.com,BlueCross BlueShield,209021621,FALSE,
+30,David Thompson,12-10-1985,(652) 458-5147,david.thompson@email.com,UnitedHealth,205424244,TRUE,05/15/2025
+31,Richard Robinson,09-06-1952,(669) 677-1128,richard.robinson@email.com,BlueCross BlueShield,619491278,FALSE,
+32,Dorothy Nelson,12/28/1981,(755) 848-4710,dorothy.nelson@email.com,UnitedHealth,264342109,TRUE,04/27/2025
+33,Amanda Rivera,09-01-1976,(239) 784-4642,amanda.rivera@email.com,Cigna,522983450,FALSE,
+34,Matthew Anderson,05/26/1973,(684) 597-4984,matthew.anderson@email.com,Kaiser Permanente,507279201,TRUE,05/15/2025
+35,Kenneth Thomas,06/13/1965,(275) 968-2685,kenneth.thomas@email.com,UnitedHealth,991992162,FALSE,05/25/2025
+36,James Roberts,10-05-2005,(610) 919-3678,james.roberts@email.com,Aetna,566397828,TRUE,05-01-2025
+37,Joseph Gonzalez,01-08-1952,(722) 438-5870,joseph.gonzalez@email.com,BlueCross BlueShield,390661074,TRUE,12/23/2023
+38,John Baker,04-11-1988,(235) 257-4271,john.baker@email.com,Humana,221832211,FALSE,02-06-2024
+39,Lisa Clark,12-04-1950,(513) 583-5223,lisa.clark@email.com,Aetna,236559946,TRUE,01-08-2025
+40,William Perez,12-01-1968,(991) 616-3182,william.perez@email.com,BlueCross BlueShield,116668927,TRUE,02/27/2025
+41,Anthony Williams,05-03-1989,(334) 606-1246,anthony.williams@email.com,Aetna,469075844,FALSE,
+42,Matthew Robinson,03/21/1974,(749) 249-9050,matthew.robinson@email.com,Humana,894834496,FALSE,
+43,Angela Johnson,01-12-1967,(637) 738-8991,angela.johnson@email.com,UnitedHealth,821693047,TRUE,03/25/2025
+44,Angela Thompson,11-03-1964,(891) 867-8480,angela.thompson@email.com,Kaiser Permanente,342895495,TRUE,05/15/2025
+45,William King,04-06-1958,(819) 876-4117,william.king@email.com,Humana,571546672,TRUE,03/15/2024
+46,Donald Moore,08-01-1985,(381) 684-2630,donald.moore@email.com,Cigna,850984780,FALSE,
+47,Daniel Thomas,12-01-2005,(212) 698-8825,daniel.thomas@email.com,Aetna,588780268,TRUE,10-12-2023
+48,Steven Robinson,05/18/2004,(491) 915-9033,steven.robinson@email.com,Aetna,482140208,FALSE,03/20/2025
+49,William Sanchez,12/28/1964,(880) 495-8477,william.sanchez@email.com,Humana,586918580,TRUE,11/27/2023
+50,Laura Brown,04-08-1981,(994) 922-3121,laura.brown@email.com,Cigna,180266205,FALSE,12/27/2024

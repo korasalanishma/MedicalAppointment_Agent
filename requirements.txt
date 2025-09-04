@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-openai  # or langchain-anthropic if using Claude
+streamlit
+pymongo
+pandas
+openpyxl
+python-dotenv
+requests  # for Calendly API
