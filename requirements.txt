@@ -1,9 +1,8 @@
-langchain
-langchain-community
-langchain-openai  # or langchain-anthropic if using Claude
-streamlit
-pymongo
-pandas
-openpyxl
-python-dotenv
-requests  # for Calendly API
+streamlit>=1.28.0
+langchain>=0.1.0
+langchain-groq>=0.1.0
+groq>=0.4.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+pymongo>=4.5.0
+python-dotenv>=1.0.0
